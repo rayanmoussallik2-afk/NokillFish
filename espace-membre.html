@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Kill Eau Douce | Espace membre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+          <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets_css_styles.css">
+</head>
+<body data-page="member" id="q">
+  <div data-include="navbar"></div>
+  <main class="page-shell">
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">COMMUNAUTÉ NO KILL</p>
+        <h1>Rejoignez la communauté des pêcheurs responsables</h1>
+        <p>Créez votre compte, échangez avec la communauté et participez aux événements dédiés à la pêche responsable.</p>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="content-card h-100">
+              <ul class="nav nav-pills mb-4" id="memberTabs" role="tablist">
+                <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#registerPane" type="button" id="f" >Inscription</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#loginPane" type="button" id="f">Connexion</button></li>
+              </ul>
+              <div class="tab-content">
+                <div class="tab-pane fade show active" id="registerPane">
+                  <form id="registerForm" novalidate>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label class="form-label" for="registerName">Nom</label>
+                        <input id="registerName" class="form-control" type="text">
+                        <div class="invalid-feedback"></div>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label" for="registerEmail">Email</label>
+                        <input id="registerEmail" class="form-control" type="email">
+                        <div class="invalid-feedback"></div>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label" for="registerPassword">Mot de passe</label>
+                        <input id="registerPassword" class="form-control" type="password">
+                        <div class="invalid-feedback"></div>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label" for="registerConfirm">Confirmation</label>
+                        <input id="registerConfirm" class="form-control" type="password">
+                        <div class="invalid-feedback"></div>
+                      </div>
+                    </div>
+                    <button class="btn btn-success mt-4 rounded-pill px-4" type="submit">Creer un compte</button>
+                    <div id="registerFeedback" class="form-feedback mt-3"></div>
+                  </form>
+                </div>
+                <div class="tab-pane fade" id="loginPane">
+                  <form id="loginForm" novalidate>
+                    <div class="mb-3">
+                      <label class="form-label" for="loginEmail">Email</label>
+                      <input id="loginEmail" class="form-control" type="email">
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label" for="loginPassword">Mot de passe</label>
+                      <input id="loginPassword" class="form-control" type="password">
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <button class="btn btn-outline-success rounded-pill px-4" type="submit">Se connecter</button>
+                    <div id="loginFeedback" class="form-feedback mt-3"></div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="content-card h-100">
+              <h2>Mon profil</h2>
+              <div id="memberProfile" class="profile-card"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets_js_app.js"></script>
+</body>
+</html>

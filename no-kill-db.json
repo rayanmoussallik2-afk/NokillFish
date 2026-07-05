@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "name": "No Kill Eau Douce JSON database",
+    "version": "1.0.0",
+    "updatedAt": "2026-06-08T00:00:00.000Z",
+    "storageKey": "noKillProjectData",
+    "note": "Ce fichier sert de structure de reference. Dans cette version statique, les donnees vivantes sont synchronisees dans localStorage et exportables depuis admin.html."
+  },
+  "admin": {
+    "email": "admin@nokill.local",
+    "passwordDemo": "Admin2026!",
+    "role": "Administrateur"
+  },
+  "members": [
+    {
+      "name": "Salma Idrissi",
+      "email": "salma@nkill.ma",
+      "password": "Peche123",
+      "joinedAt": "2026-05-31"
+    }
+  ],
+  "species": [
+    {
+      "id": 1,
+      "name": "Truite fario",
+      "zone": "riviere",
+      "description": "Espece emblematique des cours d'eau frais.",
+      "difficulty": "Moyenne"
+    },
+    {
+      "id": 2,
+      "name": "Brochet",
+      "zone": "lac",
+      "description": "Predateur puissant, ideal pour la sensibilisation No Kill.",
+      "difficulty": "Elevee"
+    }
+  ],
+  "articles": [],
+  "media": [],
+  "events": [],
+  "registrations": [],
+  "newsletters": [],
+  "contacts": [],
+  "changelog": []
+}

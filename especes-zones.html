@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Kill Eau Douce | Especes & zones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets_css_styles.css">
+</head>
+<body data-page="species"id="q">
+  <div data-include="navbar"></div>
+  <main class="page-shell">
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">DÉCOUVRIR LA BIODIVERSITÉ AQUATIQUE</p>
+        <h1>Explorer les espèces et les zones de pêche</h1>
+        <p>Découvrez les principales espèces de poissons d’eau douce et les zones de pêche adaptées à une pratique responsable du « No Kill ».</p>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container">
+        <div class="filter-toolbar">
+          <input id="speciesSearch" class="form-control" type="search" placeholder="Rechercher une espece ou une zone">
+          <select id="zoneFilter" class="form-select">
+            <option value="all">Toutes les zones</option>
+            <option value="riviere">Rivière</option>
+            <option value="lac">Lac</option>
+            <option value="montagne">Montagne</option>
+          </select>
+        </div>
+        <div class="row g-4 mt-1" id="speciesGrid"></div>
+        <div id="speciesEmpty" class="alert alert-warning mt-4 d-none">Aucune espece ne correspond a votre recherche.</div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets_js_app.js"></script>
+</body>
+</html>

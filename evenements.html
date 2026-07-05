@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Kill Eau Douce | Evenements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets_css_styles.css">
+</head>
+<body data-page="events"id="q">
+  <div data-include="navbar"></div>
+  <main class="page-shell">
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">ÉVÉNEMENTS COMMUNAUTAIRES</p>
+        <h1>Participez aux événements de la communauté No Kill</h1>
+        <p>Découvrez les concours, ateliers et activités de sensibilisation organisés pour promouvoir la pêche responsable et la protection des milieux aquatiques..</p>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="row g-4" id="eventsGrid"></div>
+          </div>
+          <div class="col-lg-5">
+            <div class="content-card sticky-card">
+              <h2>Inscription à un événement</h2>
+              <form id="eventForm" novalidate>
+                <div class="mb-3">
+                  <label class="form-label" for="eventMemberName">Nom :</label>
+                  <input id="eventMemberName" class="form-control" type="text">
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="eventMemberEmail">Email :</label>
+                  <input id="eventMemberEmail" class="form-control" type="email">
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="eventSelect">Evenement :</label>
+                  <select id="eventSelect" class="form-select"></select>
+                  <div class="invalid-feedback"></div>
+                </div>
+                <button class="btn btn-success w-100 rounded-pill" type="submit">Valider l'inscription</button>
+                <div id="eventFeedback" class="form-feedback mt-3"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets_js_app.js"></script>
+</body>
+</html>

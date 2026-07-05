@@ -1,0 +1,107 @@
+{
+  "_comment": "Données statiques No Kill — espèces, zones, FAQ, paramètres. Pas de BDD nécessaire pour ces données.",
+
+  "site": {
+    "name": "No Kill Eau Douce",
+    "version": "2.0.0",
+    "languages": ["fr", "ar"],
+    "defaultLang": "fr",
+    "responsive": true,
+    "contact_email": "admin@nokill.local"
+  },
+
+  "especes": [
+    {
+      "id": 1,
+      "nom": "Truite fario",
+      "zone": "riviere",
+      "description": "Espèce emblématique des cours d'eau frais.",
+      "difficulte": "Moyenne"
+    },
+    {
+      "id": 2,
+      "nom": "Brochet",
+      "zone": "lac",
+      "description": "Prédateur puissant, idéal pour la sensibilisation No Kill.",
+      "difficulte": "Élevée"
+    },
+    {
+      "id": 3,
+      "nom": "Black-bass",
+      "zone": "lac",
+      "description": "Recherche précise et relâche soigneux recommandés.",
+      "difficulte": "Moyenne"
+    },
+    {
+      "id": 4,
+      "nom": "Barbeau",
+      "zone": "riviere",
+      "description": "Poisson combatif des grandes rivières.",
+      "difficulte": "Accessible"
+    },
+    {
+      "id": 5,
+      "nom": "Omble",
+      "zone": "montagne",
+      "description": "Espèce fragile des eaux froides de montagne.",
+      "difficulte": "Élevée"
+    }
+  ],
+
+  "zones": [
+    {
+      "id": "riviere",
+      "label_fr": "Rivière",
+      "label_ar": "نهر",
+      "description": "Cours d'eau doux, courant, idéal pour la truite et le barbeau."
+    },
+    {
+      "id": "lac",
+      "label_fr": "Lac",
+      "label_ar": "بحيرة",
+      "description": "Plan d'eau calme, idéal pour le brochet et le black-bass."
+    },
+    {
+      "id": "montagne",
+      "label_fr": "Montagne",
+      "label_ar": "جبل",
+      "description": "Eaux froides d'altitude, habitat de l'omble."
+    }
+  ],
+
+  "faq": [
+    {
+      "id": 1,
+      "question_fr": "Pourquoi pratiquer la pêche « No Kill » ?",
+      "question_ar": "لماذا نمارس صيد نو كيل؟",
+      "reponse_fr": "La remise à l'eau du poisson permet de préserver les espèces et de protéger la biodiversité aquatique.",
+      "reponse_ar": "إرجاع السمكة إلى الماء يساعد على الحفاظ على الأنواع وحماية التنوع البيولوجي المائي."
+    },
+    {
+      "id": 2,
+      "question_fr": "Comment participer à un événement ?",
+      "question_ar": "كيف أشارك في فعالية؟",
+      "reponse_fr": "Accédez à la rubrique Événements, choisissez l'activité souhaitée puis remplissez le formulaire d'inscription.",
+      "reponse_ar": "ادخل إلى قسم الفعاليات، اختر النشاط المطلوب، ثم املأ استمارة التسجيل."
+    },
+    {
+      "id": 3,
+      "question_fr": "Qui peut rejoindre la communauté No Kill ?",
+      "question_ar": "من يمكنه الانضمام إلى مجتمع نو كيل؟",
+      "reponse_fr": "Tous les passionnés de pêche responsable, les associations environnementales et les amoureux de la nature sont les bienvenus.",
+      "reponse_ar": "كل عشاق الصيد المسؤول والجمعيات البيئية ومحبي الطبيعة مرحب بهم."
+    }
+  ],
+
+  "parametres": {
+    "newsletter_themes": [
+      { "value": "articles",    "label_fr": "Articles écologiques",   "label_ar": "مقالات بيئية" },
+      { "value": "evenements",  "label_fr": "Événements et concours", "label_ar": "فعاليات ومسابقات" },
+      { "value": "especes",     "label_fr": "Espèces et zones",       "label_ar": "أنواع ومناطق" }
+    ],
+    "media_types": ["photo", "video"],
+    "difficultes": ["Accessible", "Moyenne", "Élevée"],
+    "upload_extensions_allowed": ["jpg", "jpeg", "png", "gif", "mp4", "webm"],
+    "upload_max_size_mb": 10
+  }
+}

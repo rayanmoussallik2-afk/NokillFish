@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Kill Eau Douce | Galerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets_css_styles.css?v=gallery-visuals">
+</head>
+<body data-page="gallery"id="q">
+  <div data-include="navbar"></div>
+  <main class="page-shell">
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">Photos & videos</p>
+        <h1>Photos et vidéos de la communauté No Kill</h1>
+        <p>Découvrez les photos et vidéos partagées par les membres afin de valoriser la pêche responsable et la préservation des milieux aquatiques..</p>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="content-card sticky-card">
+              <h2>Partager un souvenir</h2>
+              <form id="mediaForm" novalidate>
+                <div class="mb-3">
+                  <label for="mediaTitle" class="form-label">Titre</label>
+                  <input id="mediaTitle" class="form-control" type="text" placeholder="Ex : Truite du matin...">
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label for="mediaAuthor" class="form-label">Votre nom</label>
+                  <input id="mediaAuthor" class="form-control" type="text" placeholder="Votre nom ou pseudo">
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label for="mediaType" class="form-label">Type</label>
+                  <select id="mediaType" class="form-select">
+                    <option value="">Choisir</option>
+                    <option value="photo">Photo</option>
+                    <option value="video">Video</option>
+                  </select>
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label for="mediaZone" class="form-label">Zone</label>
+                  <input id="mediaZone" class="form-control" type="text" placeholder="Lac, riviere, barrage...">
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="mb-3">
+                  <label for="mediaFile" class="form-label">Fichier <span class="text-muted">(photo JPG/PNG ou video MP4)</span></label>
+                  <input id="mediaFile" class="form-control" type="file" accept="image/*,video/mp4,video/webm">
+                  <div class="invalid-feedback"></div>
+                  <div id="mediaPreviewWrap" class="mt-2 d-none">
+                    <img id="mediaPreviewImg" src="" alt="Apercu" class="img-fluid rounded-3 w-100" style="max-height:160px;object-fit:cover;">
+                    <video id="mediaPreviewVid" src="" class="w-100 rounded-3 d-none mt-1" style="max-height:160px;" controls muted></video>
+                  </div>
+                </div>
+                <button class="btn btn-success w-100 rounded-pill" type="submit">
+                  <i class="bi bi-cloud-upload me-1"></i>Publier
+                </button>
+                <div id="mediaFeedback" class="form-feedback mt-3"></div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="filter-toolbar mb-4">
+              <select id="galleryFilter" class="form-select">
+                <option value="all">Tous les medias</option>
+                <option value="photo">Photos</option>
+                <option value="video">Videos</option>
+              </select>
+            </div>
+            <div class="row g-4" id="galleryGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets_js_app.js?v=gallery-visuals"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Kill Eau Douce | Administration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets_css_styles.css">
+</head>
+<body data-page="admin" id="q">
+  <div data-include="navbar"></div>
+
+  <main class="page-shell">
+
+    <!-- ── Hero ── -->
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">Espace administrateur</p>
+        <h1>Tableau de bord</h1>
+        <p>Gestion centralisée des membres, contenus, événements et statistiques de la communauté No Kill.</p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+
+        <!-- ── KPI stats ── -->
+        <div class="row g-3 mb-5" id="adminKpiRow">
+          <div class="col-6 col-md-4 col-xl">
+            <div class="adm-kpi nk-reveal">
+              <div class="adm-kpi-icon" style="--kpi-color:#2f6a4f"><i class="bi bi-people-fill"></i></div>
+              <strong id="adminMembers">0</strong>
+              <span>Membres</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-xl">
+            <div class="adm-kpi nk-reveal" style="animation-delay:.08s">
+              <div class="adm-kpi-icon" style="--kpi-color:#c7a96b"><i class="bi bi-journal-richtext"></i></div>
+              <strong id="adminArticles">0</strong>
+              <span>Articles</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-xl">
+            <div class="adm-kpi nk-reveal" style="animation-delay:.16s">
+              <div class="adm-kpi-icon" style="--kpi-color:#12324a"><i class="bi bi-images"></i></div>
+              <strong id="adminMedia">0</strong>
+              <span>Médias</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-xl">
+            <div class="adm-kpi nk-reveal" style="animation-delay:.24s">
+              <div class="adm-kpi-icon" style="--kpi-color:#4a8a68"><i class="bi bi-calendar-check-fill"></i></div>
+              <strong id="adminRegistrations">0</strong>
+              <span>Inscriptions</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-xl">
+            <div class="adm-kpi nk-reveal" style="animation-delay:.32s">
+              <div class="adm-kpi-icon" style="--kpi-color:#9b6e3a"><i class="bi bi-envelope-fill"></i></div>
+              <strong id="adminNewsletters">0</strong>
+              <span>Abonnés</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Row 1 : Membres + Inscriptions ── -->
+        <div class="row g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="adm-panel nk-reveal">
+              <div class="adm-panel-head">
+                <div class="adm-panel-icon-wrap" style="--pi-color:#2f6a4f">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <div>
+                  <h2>Membres</h2>
+                  <p>Liste de tous les membres inscrits</p>
+                </div>
+              </div>
+              <div id="adminMembersList" class="adm-list"></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="adm-panel nk-reveal" style="animation-delay:.1s">
+              <div class="adm-panel-head">
+                <div class="adm-panel-icon-wrap" style="--pi-color:#4a8a68">
+                  <i class="bi bi-calendar-check-fill"></i>
+                </div>
+                <div>
+                  <h2>Inscriptions</h2>
+                  <p>Participations aux événements</p>
+                </div>
+              </div>
+              <div id="adminRegistrationsList" class="adm-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Row 2 : Articles + Médias ── -->
+        <div class="row g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="adm-panel nk-reveal">
+              <div class="adm-panel-head">
+                <div class="adm-panel-icon-wrap" style="--pi-color:#c7a96b">
+                  <i class="bi bi-journal-richtext"></i>
+                </div>
+                <div>
+                  <h2>Articles</h2>
+                  <p>Contenus publiés par la communauté</p>
+                </div>
+              </div>
+              <div id="adminArticlesList" class="adm-list"></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="adm-panel nk-reveal" style="animation-delay:.1s">
+              <div class="adm-panel-head">
+                <div class="adm-panel-icon-wrap" style="--pi-color:#12324a">
+                  <i class="bi bi-images"></i>
+                </div>
+                <div>
+                  <h2>Médias</h2>
+                  <p>Photos et vidéos partagés</p>
+                </div>
+              </div>
+              <div id="adminMediaList" class="adm-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Row 3 : Newsletter plein largeur ── -->
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="adm-panel nk-reveal">
+              <div class="adm-panel-head">
+                <div class="adm-panel-icon-wrap" style="--pi-color:#9b6e3a">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <div>
+                  <h2>Abonnés newsletter</h2>
+                  <p>Inscrits depuis la page d'accueil</p>
+                </div>
+              </div>
+              <div id="adminNewslettersList" class="adm-list adm-list-cols"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets_js_app.js"></script>
+</body>
+</html>
